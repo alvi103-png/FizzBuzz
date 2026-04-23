@@ -10,7 +10,7 @@ npm init
 
 ### Part 1 - Sass
 Sass dependencies
-
+npm
 ```
 npm install -D sass
 ```
